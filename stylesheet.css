@@ -1,383 +1,161 @@
-:root {
-  --blue: #477bbf;
-  --blue-dark: #265c9f;
-  --orange: #f09228;
-  --ink: #20242a;
-  --muted: #5d6673;
-  --line: #d9e1ee;
-  --paper: #ffffff;
-  --soft: #f5f8fc;
-  --shadow: 0 18px 50px rgba(34, 67, 110, 0.12);
-  --radius: 18px;
+/* latin-ext */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: italic;
+  font-weight: 300;
+  src: local('Titillium Web Light Italic'), local('TitilliumWeb-LightItalic'), url(https://fonts.gstatic.com/s/titilliumweb/v8/NaPFcZTIAOhVxoMyOr9n_E7fdMbepI5Db5ycm2A2xcCP.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
 }
-
-* {
-  box-sizing: border-box;
+/* latin */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: italic;
+  font-weight: 300;
+  src: local('Titillium Web Light Italic'), local('TitilliumWeb-LightItalic'), url(https://fonts.gstatic.com/s/titilliumweb/v8/NaPFcZTIAOhVxoMyOr9n_E7fdMbepI5DYZycm2A2xQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  color: var(--ink);
-  font-family: "Titillium Web", Verdana, Helvetica, Arial, sans-serif;
-  font-size: 16px;
-  line-height: 1.62;
-  background:
-    radial-gradient(circle at top left, rgba(71, 123, 191, 0.13), transparent 28rem),
-    linear-gradient(180deg, #f8fbff 0%, #eef4fb 100%);
-}
-
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background-image: linear-gradient(rgba(71, 123, 191, 0.055) 1px, transparent 1px), linear-gradient(90deg, rgba(71, 123, 191, 0.055) 1px, transparent 1px);
-  background-size: 38px 38px;
-}
-
-a {
-  color: var(--blue-dark);
-  text-decoration: none;
-  font-weight: 600;
-}
-
-a:focus,
-a:hover {
-  color: var(--orange);
-}
-
-strong {
-  font-weight: 800;
-}
-
-.navbar {
-  position: fixed;
-  top: 0;
-  left: 0;
-  right: 0;
-  z-index: 1000;
-  display: flex;
-  justify-content: center;
-  gap: 28px;
-  padding: 12px 16px;
-  background: rgba(255, 255, 255, 0.92);
-  border-bottom: 1px solid var(--line);
-  box-shadow: 0 6px 24px rgba(34, 67, 110, 0.08);
-  backdrop-filter: blur(14px);
-}
-
-.navbar a {
-  padding: 8px 13px;
-  border-radius: 999px;
-  color: var(--ink);
-  font-size: 14px;
-  font-weight: 800;
-  letter-spacing: 0.04em;
-}
-
-.navbar a:hover,
-.navbar a.active {
-  color: #fff;
-  background: var(--blue);
-}
-
-.page {
-  position: relative;
-  width: min(920px, calc(100% - 34px));
-  margin: 0 auto;
-  padding: 96px 0 56px;
-}
-
-.card {
-  background: rgba(255, 255, 255, 0.9);
-  border: 1px solid var(--line);
-  border-radius: var(--radius);
-  box-shadow: var(--shadow);
-}
-
-.hero {
-  display: grid;
-  grid-template-columns: 270px 1fr;
-  gap: 26px;
-  padding: 28px;
-  align-items: center;
-}
-
-.hero-media {
-  display: grid;
-  gap: 16px;
-}
-
-.avatar-card {
-  position: relative;
-  display: grid;
-  place-items: center;
-  min-height: 272px;
-  overflow: hidden;
-  border-radius: 20px;
-  color: #fff;
-  background:
-    radial-gradient(circle at 30% 25%, rgba(240, 146, 40, 0.9), transparent 34%),
-    linear-gradient(145deg, #22558f 0%, #477bbf 52%, #89b7eb 100%);
-}
-
-.avatar-card::before,
-.avatar-card::after {
-  content: "";
-  position: absolute;
-  border: 1px solid rgba(255, 255, 255, 0.38);
-  border-radius: 999px;
-}
-
-.avatar-card::before {
-  width: 190px;
-  height: 190px;
-}
-
-.avatar-card::after {
-  width: 132px;
-  height: 132px;
-  transform: rotate(35deg) scaleX(1.45);
-}
-
-.avatar-card span {
-  position: relative;
-  z-index: 1;
-  font-size: 76px;
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: -0.08em;
-}
-
-.avatar-card small {
-  position: absolute;
-  left: 20px;
-  bottom: 18px;
-  z-index: 1;
-  font-size: 13px;
-  font-weight: 700;
-  line-height: 1.35;
-  text-transform: uppercase;
-  letter-spacing: 0.09em;
-}
-
-.profile-links {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 8px 12px;
-  font-size: 15px;
-}
-
-.profile-links a::before,
-.links a::before {
-  content: "";
-}
-
-.hero-copy h1,
-.publication-header h1 {
-  margin: 0;
-  font-size: clamp(40px, 7vw, 62px);
+/* latin-ext */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: italic;
   font-weight: 400;
-  line-height: 1;
-  letter-spacing: -0.03em;
+  src: local('Titillium Web Italic'), local('TitilliumWeb-Italic'), url(https://fonts.gstatic.com/s/titilliumweb/v8/NaPAcZTIAOhVxoMyOr9n_E7fdMbWAaxWTL6RsVo_.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: italic;
+  font-weight: 400;
+  src: local('Titillium Web Italic'), local('TitilliumWeb-Italic'), url(https://fonts.gstatic.com/s/titilliumweb/v8/NaPAcZTIAOhVxoMyOr9n_E7fdMbWD6xWTL6RsQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: italic;
+  font-weight: 600;
+  src: local('Titillium Web SemiBold Italic'), local('TitilliumWeb-SemiBoldItalic'), url(https://fonts.gstatic.com/s/titilliumweb/v8/NaPFcZTIAOhVxoMyOr9n_E7fdMbe0IhDb5ycm2A2xcCP.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: italic;
+  font-weight: 600;
+  src: local('Titillium Web SemiBold Italic'), local('TitilliumWeb-SemiBoldItalic'), url(https://fonts.gstatic.com/s/titilliumweb/v8/NaPFcZTIAOhVxoMyOr9n_E7fdMbe0IhDYZycm2A2xQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: normal;
+  font-weight: 300;
+  src: local('Titillium Web Light'), local('TitilliumWeb-Light'), url(https://fonts.gstatic.com/s/titilliumweb/v8/NaPDcZTIAOhVxoMyOr9n_E7ffGjEGIVzY5abuWIGxA.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: normal;
+  font-weight: 300;
+  src: local('Titillium Web Light'), local('TitilliumWeb-Light'), url(https://fonts.gstatic.com/s/titilliumweb/v8/NaPDcZTIAOhVxoMyOr9n_E7ffGjEGItzY5abuWI.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Titillium Web Regular'), local('TitilliumWeb-Regular'), url(https://fonts.gstatic.com/s/titilliumweb/v8/NaPecZTIAOhVxoMyOr9n_E7fdM3mDaZRbryhsA.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Titillium Web Regular'), local('TitilliumWeb-Regular'), url(https://fonts.gstatic.com/s/titilliumweb/v8/NaPecZTIAOhVxoMyOr9n_E7fdMPmDaZRbrw.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: normal;
+  font-weight: 600;
+  src: local('Titillium Web SemiBold'), local('TitilliumWeb-SemiBold'), url(https://fonts.gstatic.com/s/titilliumweb/v8/NaPDcZTIAOhVxoMyOr9n_E7ffBzCGIVzY5abuWIGxA.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Titillium Web';
+  font-style: normal;
+  font-weight: 600;
+  src: local('Titillium Web SemiBold'), local('TitilliumWeb-SemiBold'), url(https://fonts.gstatic.com/s/titilliumweb/v8/NaPDcZTIAOhVxoMyOr9n_E7ffBzCGItzY5abuWI.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 
-.kicker {
-  margin: 0 0 8px;
-  color: var(--orange);
-  font-size: 13px;
-  font-weight: 800;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+/* Design Credits: Jon Barron and Abhishek Kar and Saurabh Gupta*/
+a {
+  color: #1772d0;
+  text-decoration:none;
 }
-
-.subtitle {
-  margin: 8px 0 20px;
-  color: var(--muted);
+a:focus, a:hover {
+  color: #f09228;
+  text-decoration:none;
+}
+body,td,th {
+  font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 400
+}
+heading {
+  font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
   font-size: 19px;
-  font-weight: 700;
+  font-weight: 1000
+}
+strong {
+  font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
+  font-size: 16px;
+  font-weight: 800
+}
+strongred {
+  font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
+  color: 'red' ;
+  font-size: 16px
+}
+sectionheading {
+  font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
+  font-size: 22px;
+  font-weight: 600
+}
+pageheading {
+  font-family: 'Titillium Web', Verdana, Helvetica, sans-serif;
+  font-size: 38px;
+  font-weight: 400
 }
 
-.email-line {
-  margin-bottom: 0;
+.image_mouseout {
+  width: 100%;
+  height: 100%; 
+  position: relative;
 }
 
-.section {
-  margin-top: 22px;
-  padding: 24px 28px;
+.image_mouseover {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  transition: opacity .2s ease-in-out;
+  -moz-transition: opacity .2s ease-in-out;
+  -webkit-transition: opacity .2s ease-in-out;
 }
 
-.section h2 {
-  margin: 0 0 16px;
-  padding-left: 14px;
-  border-left: 5px solid var(--blue);
-  font-size: 24px;
-  line-height: 1.25;
+.fade {
+  transition: opacity .2s ease-in-out;
+  -moz-transition: opacity .2s ease-in-out;
+  -webkit-transition: opacity .2s ease-in-out;
 }
 
-.section h3 {
-  margin: 0 0 8px;
-  color: #1d2b3f;
-  font-size: 19px;
-  line-height: 1.32;
-}
-
-.section p {
-  margin: 0 0 10px;
-}
-
-.section-title-row {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 18px;
-  margin-bottom: 12px;
-}
-
-.section-title-row h2 {
-  margin-bottom: 0;
-}
-
-.section-link,
-.toggle-button {
-  flex: 0 0 auto;
-  border: 1px solid var(--line);
-  border-radius: 999px;
-  padding: 8px 13px;
-  background: var(--soft);
-  color: var(--blue-dark);
-  font: inherit;
-  font-size: 14px;
-  font-weight: 800;
-  cursor: pointer;
-}
-
-.news-list {
-  margin: 0;
-  padding-left: 22px;
-}
-
-.news-list li {
-  margin: 6px 0;
-}
-
-.project-row,
-.pub-item {
-  padding: 18px 0;
-  border-top: 1px solid var(--line);
-}
-
-.project-row:first-of-type,
-.pub-item:first-child {
-  border-top: 0;
-}
-
-.project-row {
-  display: grid;
-  grid-template-columns: 128px 1fr;
-  gap: 18px;
-}
-
-.project-badge {
-  align-self: start;
-  border-radius: 14px;
-  padding: 10px 12px;
-  color: #fff;
-  background: linear-gradient(135deg, var(--blue), var(--blue-dark));
-  font-size: 13px;
-  font-weight: 800;
-  text-align: center;
-}
-
-.links {
-  color: var(--muted);
-  font-size: 15px;
-}
-
-.grid-two {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 22px;
-  padding: 0;
-}
-
-.compact-card {
-  padding: 24px 28px;
-}
-
-.tag-cloud {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-}
-
-.tag-cloud span {
-  display: inline-flex;
-  border: 1px solid rgba(71, 123, 191, 0.22);
-  border-radius: 999px;
-  padding: 7px 11px;
-  background: #f2f7ff;
-  color: #284b75;
-  font-size: 14px;
-  font-weight: 700;
-}
-
-.contact-card {
-  margin-bottom: 20px;
-}
-
-.design-note {
-  color: var(--muted);
-  font-size: 14px;
-}
-
-.publication-header {
-  text-align: center;
-}
-
-.pub-list {
-  display: grid;
-}
-
-.pub-item p:last-child {
-  margin-bottom: 0;
-}
-
-@media (max-width: 760px) {
-  .navbar {
-    position: static;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-
-  .page {
-    width: min(100% - 22px, 920px);
-    padding-top: 20px;
-  }
-
-  .hero,
-  .project-row,
-  .grid-two {
-    grid-template-columns: 1fr;
-  }
-
-  .hero,
-  .section,
-  .compact-card {
-    padding: 20px;
-  }
-
-  .avatar-card {
-    min-height: 220px;
-  }
-
-  .section-title-row {
-    align-items: flex-start;
-    flex-direction: column;
-  }
+span.highlight {
+  background-color: #ffffd0;
 }

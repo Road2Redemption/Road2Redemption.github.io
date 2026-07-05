@@ -1,5 +1,15 @@
-function toggleblock(blockId) {
-  const block = document.getElementById(blockId);
-  if (!block) return;
-  block.style.display = block.style.display === 'none' ? '' : 'none';
+function toggleblock(blockId)
+{
+   var block = document.getElementById(blockId);
+   if (block.style.display == 'none') {
+    block.style.display = 'block' ;
+   } else {
+    block.style.display = 'none' ;
+   }
+}
+
+function hideblock(blockId)
+{
+   var block = document.getElementById(blockId);
+   block.style.display = 'none' ;
 }

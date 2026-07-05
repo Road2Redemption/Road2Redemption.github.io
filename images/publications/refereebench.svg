@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="300" viewBox="0 0 520 300">
+  <rect width="520" height="300" rx="24" fill="#f7fbff"/>
+  <rect x="18" y="18" width="484" height="264" rx="20" fill="#2f6b4f" opacity="0.95"/>
+  <path d="M46 224 C122 124 184 194 244 116 C304 38 380 110 472 66" fill="none" stroke="rgba(255,255,255,.72)" stroke-width="10" stroke-linecap="round"/>
+  <g stroke="rgba(255,255,255,.28)" stroke-width="2">
+    <path d="M70 56V244M150 56V244M230 56V244M310 56V244M390 56V244M470 56V244"/>
+    <path d="M48 78H472M48 130H472M48 182H472M48 234H472"/>
+  </g>
+  <text x="48" y="136" font-family="Verdana, Helvetica, sans-serif" font-size="38" font-weight="700" fill="white">RefereeBench</text>
+  <text x="50" y="182" font-family="Verdana, Helvetica, sans-serif" font-size="22" font-weight="600" fill="rgba(255,255,255,.9)">Multi-sport refereeing</text>
+</svg>

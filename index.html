@@ -1,139 +1,207 @@
-<!DOCTYPE html>
+<!DOCTYPE HTML>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Yichen Xu</title>
-  <meta name="author" content="Yichen Xu">
-  <meta name="description" content="Yichen Xu's academic homepage. Research in large language models, multimodal large language models, chart understanding, AI safety, AI agents, and AI for sports.">
-  <meta name="keywords" content="Yichen Xu, Renmin University of China, RUC, AIM3 Lab, large language models, multimodal large language models, AI for sports, chart understanding">
-  <link rel="stylesheet" href="stylesheet.css">
-  <script src="scripts/functions.js" defer></script>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <title>Yichen Xu</title>
+
+    <meta name="author" content="Yichen Xu">
+    <meta name="description" content="Yichen Xu's Homepage">
+    <meta name="keywords" content="Yichen Xu, Computer Science, Artificial Intelligence, Large Language Models, Multimodal Large Language Models, AI for Sports">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+    <link rel="icon" type="image/svg+xml" href="images/yichenxu.svg">
+
+    <script src="scripts/functions.js"></script>
+
+    <style>
+        html { scroll-behavior: smooth; }
+        * { box-sizing: border-box; }
+        body { margin: 0; }
+        .navbar {
+            display: flex;
+            justify-content: center;
+            list-style-type: none;
+            padding: 10px 0;
+            margin: 0;
+            background-color: white;
+            position: fixed;
+            top: 0;
+            width: 100%;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+        }
+        .navbar li { margin-right: 90px; }
+        .navbar li:last-child { margin-right: 0; }
+        .navbar a {
+            text-decoration: none;
+            padding: 10px 15px;
+            color: black;
+            font-weight: bold;
+        }
+        .navbar a:hover { background-color: #6891D5; color: white; }
+        .active { background-color: #6891D5; color: white; }
+        @media (max-width: 840px) {
+            .navbar { position: static; flex-wrap: wrap; gap: 6px; }
+            .navbar li { margin-right: 0; }
+            table[width="840"] { width: 100%; }
+            table[width="840"] > tbody > tr > td { padding-left: 10px; padding-right: 10px; }
+            img { max-width: 100%; height: auto; }
+            td[width="33%"], td[width="67%"] { display: block; width: 100%; }
+        }
+    </style>
 </head>
-<body>
-  <nav class="navbar" aria-label="Primary navigation">
-    <a class="active" href="index.html">HOME</a>
-    <a href="publication.html">PUBLICATIONS</a>
-    <a href="#projects">PROJECTS</a>
-    <a href="#contact">CONTACT</a>
-    <a href="#top">BACK TO TOP</a>
-  </nav>
 
-  <main id="top" class="page">
-    <section class="hero card">
-      <div class="hero-media" aria-label="Yichen Xu profile mark">
-        <div class="avatar-card">
-          <span>YX</span>
-          <small>MLLMs<br>Sports AI<br>Charts</small>
-        </div>
-        <div class="profile-links" aria-label="External links">
-          <a href="https://scholar.google.com/citations?user=_OBD-QYAAAAJ&hl=zh-CN&oi=ao" target="_blank" rel="noreferrer">Google Scholar</a>
-          <a href="https://github.com/Road2Redemption" target="_blank" rel="noreferrer">GitHub</a>
-          <a href="https://road2redemption.github.io/" target="_blank" rel="noreferrer">Website</a>
-        </div>
-      </div>
+<body data-gr-c-s-loaded="true">
 
-      <div class="hero-copy">
-        <p class="kicker">Renmin University of China - AIM3 Lab</p>
-        <h1>Yichen Xu</h1>
-        <p class="subtitle">M.E. student in Computer Science and Technology</p>
-        <p>
-          I am a graduate student at the School of Information, Renmin University of China, advised by Prof. Qin Jin and Asst. Prof. Wenxuan Wang. My research focuses on <strong>large language models</strong>, <strong>multimodal large language models</strong>, <strong>LLM safety</strong>, <strong>AI agents</strong>, and <strong>AI for sports</strong>.
-        </p>
-        <p>
-          I work on benchmarks and systems that test whether multimodal models can reason across languages, charts, videos, and real-world sports rules. I am also an intern student at Alibaba Cloud.
-        </p>
-        <p class="email-line">
-          <strong>Email:</strong>
-          <a href="mailto:xu_yichen@ruc.edu.cn">xu_yichen@ruc.edu.cn</a> /
-          <a href="mailto:yichenxu8856@gmail.com">yichenxu8856@gmail.com</a>
-        </p>
-      </div>
-    </section>
+<ul class="navbar">
+    <li><a href="index.html" class="active">HOME</a></li>
+    <li><a href="publication.html">PUBLICATION</a></li>
+    <li><a href="team.html">TEAM</a></li>
+    <li><a href="about.html">ABOUT</a></li>
+    <li><a href="#">BACK TO TOP</a></li>
+</ul>
+<br>
 
-    <section class="section card">
-      <h2>News</h2>
-      <ul class="news-list">
-        <li><strong>[Jun. 2026]</strong> Started as an intern student at Alibaba Cloud.</li>
-        <li><strong>[2026]</strong> PolyChartQA was accepted to ACL 2026 Main.</li>
-        <li><strong>[2026]</strong> A Survey of Large Models in Sports was accepted to ACL 2026 Findings.</li>
-        <li><strong>[2026]</strong> ChartEditor was accepted to AAAI 2026.</li>
-        <li><strong>[2025]</strong> ChartM3 was accepted to ACM MM 2025.</li>
-        <li><strong>[2024]</strong> TinyChart was accepted to EMNLP 2024.</li>
-      </ul>
-    </section>
+<table width="840" border="0" align="center" cellspacing="0" cellpadding="20"><tbody><tr><td>
 
-    <section id="projects" class="section card">
-      <div class="section-title-row">
-        <h2>Selected Research Projects</h2>
-        <a class="section-link" href="publication.html">Full publication list</a>
-      </div>
+<!-- title -->
 
-      <article class="project-row">
-        <div class="project-badge">ACL 2026</div>
-        <div>
-          <h3>PolyChartQA: Multilingual Chart Question Answering</h3>
-          <p>
-            Led the first large-scale multilingual chart QA benchmark, covering 10 languages and 16 chart types through an automated data pipeline. Evaluations on 20+ MLLMs reveal substantial low-resource language gaps; fine-tuning Qwen2.5-VL-7B achieves state-of-the-art multilingual performance.
-          </p>
-          <p class="links">| <a href="https://arxiv.org/abs/2507.11939" target="_blank" rel="noreferrer">Paper</a> | <a href="https://github.com/Road2Redemption/PolyChartQA" target="_blank" rel="noreferrer">Code</a> |</p>
-        </div>
-      </article>
+<p align="center">
+    <pageheading>Yichen Xu</pageheading><br>
+    M.E. Student in Computer Science and Technology @ Renmin University of China<br>
+    School of Information, AIM3 Lab<br>
+    <b>Email</b>: <font id="email" style="display:inline;">xu_yichen@ruc.edu.cn</font> / <font style="display:inline;">yichenxu8856@gmail.com</font>
+</p>
 
-      <article class="project-row">
-        <div class="project-badge">ACL 2026</div>
-        <div>
-          <h3>A Survey of Large Models in Sports</h3>
-          <p>
-            Led a systematic survey of LLMs and MLLMs in sports, synthesizing 240+ papers across 19 tasks and 6 participant groups. The project also releases an open-source resource hub for sports-related datasets, benchmarks, applications, and future directions.
-          </p>
-          <p class="links">| <a href="https://www.researchgate.net/profile/Yichen-Xu-33/publication/396734233_A_Survey_of_Large_Models_in_Sports/links/68f777e9e7f5f867e6e13ea3/A-Survey-of-Large-Models-in-Sports.pdf" target="_blank" rel="noreferrer">Paper</a> | <a href="https://github.com/Road2Redemption/Awesome_Large_Models_In_Sports1" target="_blank" rel="noreferrer">Project</a> |</p>
-        </div>
-      </article>
+<!-- avatar and bio -->
 
-      <article class="project-row">
-        <div class="project-badge">Under Review</div>
-        <div>
-          <h3>RefereeBench: Automatic Sports Refereeing</h3>
-          <p>
-            Built a multi-sport refereeing benchmark for MLLMs with 900+ videos and 6,000+ QA pairs across 11 sports and 7 question types. The benchmark is fully annotated by professional referees and shows that frontier models still struggle to apply sports rules in realistic scenarios.
-          </p>
-          <p class="links">| <a href="https://arxiv.org/abs/2604.15736" target="_blank" rel="noreferrer">Preprint</a> |</p>
-        </div>
-      </article>
-    </section>
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="20">
+    <tbody>
+        <tr>
+            <td width="33%" valign="center">
+                <img src="images/yichenxu.svg" width="100%" style="border-radius:20px" alt="Yichen Xu profile image">
+                <p align="center">
+                    | <a href="https://scholar.google.com/citations?user=_OBD-QYAAAAJ&hl=zh-CN&oi=ao">Google Scholar</a> | <a href="https://github.com/Road2Redemption">GitHub</a> | </br>
+                    | <a href="https://road2redemption.github.io/">Website</a> | <a href="publication.html">Publications</a> |
+                </p>
+            </td>
 
-    <section class="section grid-two">
-      <div class="card compact-card">
-        <h2>Education</h2>
-        <p><strong>Renmin University of China</strong><br>M.E. in Computer Science and Technology, 2024 - Present</p>
-        <p><strong>Renmin University of China</strong><br>B.E. in Computer Science and Technology, 2020 - 2024</p>
-      </div>
-      <div class="card compact-card">
-        <h2>Research Interests</h2>
-        <div class="tag-cloud">
-          <span>Large Language Models</span>
-          <span>Multimodal Large Language Models</span>
-          <span>LLM Safety</span>
-          <span>AI for Sports</span>
-          <span>AI Agents</span>
-          <span>Chart Understanding</span>
-        </div>
-      </div>
-    </section>
+            <td width="67%" valign="center" align="justify">
+                <p>I am a graduate student in the School of Information at Renmin University of China (<a href="https://www.ruc.edu.cn/"><strong>RUC</strong></a>), supervised by Prof. <a href="http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js2/260ab5295d334a67beb7620e931268b1.htm"><strong>Qin Jin</strong></a> and Asst. Prof. <a href="http://info.ruc.edu.cn/jsky/szdw/ajxjgcx/jsjkxyjsx1/js3/643603df2e9e4f4c9a9d2d3b5636be51.htm"><strong>Wenxuan Wang</strong></a>.</p>
+                <p>My research interests lie in <b>Large Language Models, Multimodal Large Language Models, LLM Safety, AI Agents, Chart Understanding, and AI for Sports</b>. I am particularly interested in building benchmarks and evaluation frameworks that test whether multimodal models can reason across languages, charts, videos, and real-world sports rules.</p>
+                <p>I received my B.E. in Computer Science and Technology from Renmin University of China in 2024. I am currently also an intern student at <b>Alibaba Cloud</b>, supervised by Chenyang Lyu and Longyue Wang.</p><br>
+            </td>
+        </tr>
+    </tbody>
+</table>
 
-    <section id="contact" class="section card contact-card">
-      <h2>Contact</h2>
-      <p>
-        I am happy to discuss multimodal reasoning, AI for sports, multilingual chart understanding, and model evaluation.
-      </p>
-      <p>
-        <strong>Email:</strong> <a href="mailto:xu_yichen@ruc.edu.cn">xu_yichen@ruc.edu.cn</a> /
-        <a href="mailto:yichenxu8856@gmail.com">yichenxu8856@gmail.com</a><br>
-        <strong>Affiliation:</strong> School of Information, Renmin University of China, Beijing, China
-      </p>
-      <p class="design-note">Design inspired by clean academic homepages, including Wenxuan Wang's homepage style, with a refreshed responsive layout.</p>
-    </section>
-  </main>
-</body>
+<!-- news -->
+
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
+    <tbody>
+        <tr>
+            <td>
+                <sectionheading>&nbsp;&nbsp;News</sectionheading>
+                <ul>
+                    <li><b>[Jun. 2026]</b> I started as an intern student at Alibaba Cloud.</li>
+                    <li><b>[2026]</b> <a href="https://arxiv.org/abs/2507.11939">POLYCHARTQA</a> was accepted to ACL 2026 Main.</li>
+                    <li><b>[2026]</b> <a href="https://github.com/Road2Redemption/Awesome_Large_Models_In_Sports1">A Survey of Large Models in Sports</a> was accepted to ACL 2026 Findings.</li>
+                    <li><b>[2026]</b> ChartEditor was accepted to AAAI 2026.</li>
+                    <li><b>[2025]</b> ChartM3 was accepted to ACM MM 2025.</li>
+                    <li><b>[2024]</b> TinyChart was accepted to EMNLP 2024.</li>
+                </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<!-- selected projects -->
+
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
+    <tbody>
+        <tr>
+            <td>
+                <sectionheading>&nbsp;&nbsp;Selected Research</sectionheading>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="15">
+    <tbody>
+        <tr>
+            <td width="33%" valign="center" align="center"><img src="images/publications/polychartqa.svg" width="100%" alt="PolyChartQA thumbnail"></td>
+            <td width="67%" valign="top">
+                <p><heading>POLYCHARTQA: Multilingual Chart Question Answering</heading><br>
+                I led the first large-scale multilingual chart QA benchmark, covering 10 languages and 16 chart types. Evaluation on 20+ MLLMs reveals substantial low-resource language gaps.<br>
+                | <a href="https://arxiv.org/abs/2507.11939">paper</a> | <a href="https://github.com/Road2Redemption/PolyChartQA">code</a> |</p>
+            </td>
+        </tr>
+        <tr>
+            <td width="33%" valign="center" align="center"><img src="images/publications/sports-survey.svg" width="100%" alt="Large Models in Sports thumbnail"></td>
+            <td width="67%" valign="top">
+                <p><heading>A Survey of Large Models in Sports</heading><br>
+                I led a comprehensive survey of LLMs and MLLMs in sports, synthesizing 240+ papers across 19 tasks, 6 participant groups, datasets, benchmarks, and future directions.<br>
+                | <a href="https://github.com/Road2Redemption/Awesome_Large_Models_In_Sports1">project</a> |</p>
+            </td>
+        </tr>
+        <tr>
+            <td width="33%" valign="center" align="center"><img src="images/publications/refereebench.svg" width="100%" alt="RefereeBench thumbnail"></td>
+            <td width="67%" valign="top">
+                <p><heading>RefereeBench: Multi-Sport Refereeing for MLLMs</heading><br>
+                I built a video benchmark with 900+ videos and 6,000+ QA pairs across 11 sports and 7 question types, fully annotated by professional referees.<br>
+                | <a href="https://arxiv.org/abs/2604.15736">preprint</a> |</p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<!-- education and skills -->
+
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
+    <tbody>
+        <tr><td><sectionheading>&nbsp;&nbsp;Education</sectionheading></td></tr>
+        <tr>
+            <td>
+                <ul>
+                    <li><b>Renmin University of China</b>, M.E. in Computer Science and Technology, Sep. 2024 - Present.</li>
+                    <li><b>Renmin University of China</b>, B.E. in Computer Science and Technology, Sep. 2020 - Jun. 2024.</li>
+                </ul>
+            </td>
+        </tr>
+        <tr><td><sectionheading>&nbsp;&nbsp;Skills</sectionheading></td></tr>
+        <tr>
+            <td>
+                <ul>
+                    <li><b>Languages</b>: Chinese, English (IELTS 8.0).</li>
+                    <li><b>Programming</b>: Python, Matlab, C/C++, Java.</li>
+                    <li><b>Technologies</b>: PyTorch, TensorFlow, OpenCV, Linux.</li>
+                </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+<!-- contact -->
+
+<table width="100%" align="center" border="0" cellspacing="0" cellpadding="10">
+    <tbody>
+        <tr><td><sectionheading>&nbsp;&nbsp;Contact</sectionheading></td></tr>
+        <tr>
+            <td width="67%" valign="top" align="left">
+                <p style="margin-left: 5%;">
+                    School of Information<br>
+                    Renmin University of China<br>
+                    Beijing, P. R. China<br><br>
+                    Email: <a href="mailto:xu_yichen@ruc.edu.cn">xu_yichen@ruc.edu.cn</a> / <a href="mailto:yichenxu8856@gmail.com">yichenxu8856@gmail.com</a><br><br>
+                    <font size="2"><b>Website design</b>: adapted from the academic homepage template used by <a href="https://jarviswang94.github.io/">Wenxuan Wang</a>.</font>
+                </p>
+            </td>
+        </tr>
+    </tbody>
+</table>
+
+</td></tr></table></body>
 </html>
