@@ -1,7 +1,7 @@
 # Yichen Xu Homepage
 
-This repository hosts the personal academic homepage for Yichen Xu via GitHub Pages.
+This repository hosts Yichen Xu's single-page academic homepage via GitHub Pages.
 
-- Home: `index.html`
-- Publications: `publication.html`
+- Main page: `index.html`
 - Styles: `stylesheet.css`
+- Portrait: `assets/`
